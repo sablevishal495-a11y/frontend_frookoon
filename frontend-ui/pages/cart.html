@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700&family=League+Spartan:wght@600;700&family=Poppins:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <meta charset="UTF-8">
+  <title>Frookoon | Cart</title>
+
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="../assets/images/logo.png" alt="Frookoon Logo">
+      <span>Frookoon</span>
+    </div>
+
+    <a href="index.html" class="cart-link">Home</a>
+  </header>
+
+  <h1 class="page-title">Your Cart</h1>
+
+  <div class="products" id="cart-items"></div>
+
+  <div class="cart-summary">
+    <p class="price">Total: <span id="total">₹0</span></p>
+    <button class="add-btn" onclick="placeOrder()">Place Order</button>
+  </div>
+
+  <script src="../js/script.js"></script>
+
+  <script>
+    function placeOrder() {
+      alert("🎉 Order placed successfully!");
+
+      // reset cart properly
+      localStorage.setItem("cart", JSON.stringify([]));
+
+      // ✅ redirect to CORRECT file
+      window.location.href = "product.html";
+    }
+  </script>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <h3>Frookoon</h3>
+      <p>Fresh fruits, fast delivery 🍎</p>
+      <p class="footer-copy">© 2025 Frookoon. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>

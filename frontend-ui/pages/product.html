@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700&family=League+Spartan:wght@600;700&family=Poppins:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <meta charset="UTF-8">
+  <title>Products | Frookoon</title>
+
+  <!-- CORRECT CSS -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR (same structure as other pages) -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="../assets/images/logo.png" alt="Frookoon Logo" height="35">
+      <span>Frookoon</span>
+    </div>
+
+    <a href="cart.html" class="cart-link">
+      🛒 <span class="cart-count">0</span>
+    </a>
+  </header>
+
+  <!-- PAGE TITLE -->
+  <h1 class="page-title">Products</h1>
+
+  <!-- PRODUCTS GRID -->
+  <div class="products">
+
+    <!-- APPLE -->
+    <div class="product-card">
+      <img src="../assets/images/apple.png" alt="Apple">
+      <h3>Apple</h3>
+      <p class="price">₹120</p>
+      <button class="add-btn" onclick="addToCart('Apple', 120, '../assets/images/apple.png')">
+        Add to Cart
+      </button>
+    </div>
+
+    <!-- BANANA -->
+    <div class="product-card">
+      <img src="../assets/images/banana.png" alt="Banana">
+      <h3>Banana</h3>
+      <p class="price">₹60</p>
+      <button class="add-btn" onclick="addToCart('Banana', 60, '../assets/images/banana.png')">
+        Add to Cart
+      </button>
+    </div>
+
+  </div>
+
+  <!-- JS -->
+  <script src="../js/script.js"></script>
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer-content">
+      <h3>Frookoon</h3>
+      <p>Fresh fruits, fast delivery 🍎</p>
+      <p class="footer-copy">© 2025 Frookoon. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="../js/script.js"></script>
+
+</body>
+
+</html>
